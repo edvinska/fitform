@@ -1,0 +1,926 @@
+[
+  {
+    "id": 0,
+    "name": "Chair squat",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-000.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Chair squat. Equipment: None. Technique: Stand in front of a stable chair. Sit your hips back until you lightly touch it, then stand tall. Safety: Keep knees in line with toes; do not drop onto the chair. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 1,
+    "name": "Bodyweight squat",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-001.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Bodyweight squat. Equipment: None. Technique: Stand with feet comfortably apart. Bend hips and knees together, then drive through the whole foot to stand. Safety: Use a comfortable depth; keep heels grounded. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently.",
+    "sequence": {
+      "files": [
+        "assets/sequences/exercise-001-start.webp",
+        "assets/sequences/exercise-001-move.webp"
+      ],
+      "type": "AI-generated two-position photographic reference",
+      "validation": "Visual match only; not professionally validated"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Goblet squat",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-002.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Goblet squat. Equipment: Dumbbells. Technique: Hold one dumbbell close to the chest. Lower between your hips, then stand tall. Safety: Keep the weight close and avoid forcing depth. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 3,
+    "name": "Barbell squat",
+    "equipment": "Barbell",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-003.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Barbell squat. Equipment: Barbell. Technique: Set the bar securely on your upper back in a rack. Brace, lower with control, then stand. Safety: Use rack safeties and learn technique with a qualified coach. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 4,
+    "name": "Reverse lunge",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-004.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Reverse lunge. Equipment: None. Technique: Step one foot back, bend both knees within a comfortable range, then return to standing. Alternate sides. Safety: Use a support for balance if needed; keep front knee aligned. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 5,
+    "name": "Split squat",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-005.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Split squat. Equipment: None. Technique: Take a staggered stance. Lower straight down, then push up through the front foot. Switch sides. Safety: Keep stance stable and avoid painful depth. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 6,
+    "name": "Step-up",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-006.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Step-up. Equipment: None. Technique: Place one foot fully on a low stable step. Drive through that foot to stand, then lower slowly. Switch sides. Safety: Use a low nonslip step and support if needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 7,
+    "name": "Leg press",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-007.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Leg press. Equipment: Machines. Technique: Sit securely with feet on the platform. Bend knees within your comfortable range, then press away. Safety: Keep hips on the pad; do not lock knees or lower too deeply. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 8,
+    "name": "Glute bridge",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-008.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Glute bridge. Equipment: None. Technique: Lie on your back with knees bent and feet flat. Squeeze glutes to lift hips, then lower slowly. Safety: Do not overarch the lower back. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently.",
+    "sequence": {
+      "files": [
+        "assets/sequences/exercise-008-start.webp",
+        "assets/sequences/exercise-008-move.webp"
+      ],
+      "type": "AI-generated two-position photographic reference",
+      "validation": "Visual match only; not professionally validated"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Hip hinge",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-009.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Hip hinge. Equipment: None. Technique: Stand tall with soft knees. Push hips backward while keeping the spine neutral, then stand. Safety: Move through hips, not by rounding your back. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 10,
+    "name": "Dumbbell Romanian deadlift",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-010.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell Romanian deadlift. Equipment: Dumbbells. Technique: Hold dumbbells by your thighs. Push hips back, lower weights close to legs, then stand. Safety: Stop when hamstrings limit motion; keep back neutral. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 11,
+    "name": "Kettlebell deadlift",
+    "equipment": "Kettlebell",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-011.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Kettlebell deadlift. Equipment: Kettlebell. Technique: Stand over the bell. Hinge and bend knees to grasp it, brace, then stand tall. Lower under control. Safety: Keep the bell close; raise it on a stable platform if needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 12,
+    "name": "Barbell Romanian deadlift",
+    "equipment": "Barbell",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-012.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Barbell Romanian deadlift. Equipment: Barbell. Technique: Hold the bar near thighs. Hinge with soft knees, lower along legs, then extend hips. Safety: Use a light load initially and avoid rounding. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 13,
+    "name": "Hamstring curl",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-013.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Hamstring curl. Equipment: Machines. Technique: Set the machine pad just above ankles. Bend knees to bring heels toward hips, then return slowly. Safety: Adjust the machine to your body and avoid jerking. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 14,
+    "name": "Wall push-up",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-014.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Wall push-up. Equipment: None. Technique: Place hands at chest height on a wall. Bend elbows, bring chest toward wall, then press away. Safety: Keep body straight and elbows at a comfortable angle. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 15,
+    "name": "Incline push-up",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-015.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Incline push-up. Equipment: None. Technique: Place hands on a stable elevated surface. Lower chest toward it and push back. Safety: Do not use unstable furniture; keep hips aligned. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 16,
+    "name": "Push-up",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-016.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Push-up. Equipment: None. Technique: From a high plank, bend elbows to lower chest, then press up with your body in one line. Safety: Use an incline variation if form breaks. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 17,
+    "name": "Dumbbell floor press",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-017.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell floor press. Equipment: Dumbbells. Technique: Lie on your back with knees bent. Press dumbbells above chest, then lower until upper arms touch floor gently. Safety: Keep wrists over elbows and avoid bouncing. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 18,
+    "name": "Dumbbell bench press",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-018.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell bench press. Equipment: Dumbbells. Technique: Lie on a stable bench. Press dumbbells above chest, then lower with control. Safety: Keep feet grounded and use manageable weights. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 19,
+    "name": "Barbell bench press",
+    "equipment": "Barbell",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-019.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Barbell bench press. Equipment: Barbell. Technique: Lie on a bench, grip the bar evenly, lower toward chest, then press up. Safety: Use a spotter or correctly set safeties. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 20,
+    "name": "Chest press machine",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-020.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Chest press machine. Equipment: Machines. Technique: Adjust the seat so handles are at chest height. Press forward and return slowly. Safety: Keep shoulders relaxed and back supported. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 21,
+    "name": "Dumbbell shoulder press",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-021.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell shoulder press. Equipment: Dumbbells. Technique: Start with dumbbells at shoulder height. Press overhead, then lower with control. Safety: Avoid excessive lower-back arching. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 22,
+    "name": "Standing band row",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-022.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing band row. Equipment: Bands. Technique: Secure a band at chest height. Pull elbows back toward ribs, then release slowly. Safety: Check anchor and band condition before starting. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 23,
+    "name": "One-arm dumbbell row",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-023.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating One-arm dumbbell row. Equipment: Dumbbells. Technique: Support one hand on a stable bench. Pull the other dumbbell toward ribs, then lower. Switch sides. Safety: Keep your trunk steady; avoid twisting. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 24,
+    "name": "Seated cable row",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-024.webp",
+    "source": "AI-generated exercise contact sheet",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated cable row. Equipment: Machines. Technique: Sit upright with feet braced. Pull handle toward lower ribs, then return with control. Safety: Avoid rocking backward or rounding your back. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 25,
+    "name": "Lat pulldown",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-025.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Lat pulldown. Equipment: Machines. Technique: Secure thighs under pads. Pull bar toward upper chest, then slowly extend arms overhead. Safety: Do not pull behind your neck or swing. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 26,
+    "name": "Prone W raise",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-026.webp",
+    "source": "AI-generated violet studio contact sheet, version 30; visually screened, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Prone W raise. Equipment: None. Technique: Lie face down with elbows bent like a W. Gently lift arms and squeeze shoulder blades, then lower. Safety: Keep neck relaxed; use a small range. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 27,
+    "name": "Pull-up",
+    "equipment": "Pull-up bar",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-027.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Pull-up. Equipment: Pull-up bar. Technique: Hang from a secure bar. Pull elbows down to raise chin toward the bar, then lower under control. Safety: Use assistance if needed; avoid swinging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 28,
+    "name": "Dead bug",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-028.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 2; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dead bug. Equipment: None. Technique: Lie on your back with arms up and knees bent. Slowly extend opposite arm and leg, then switch. Safety: Keep lower back comfortably stable. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 29,
+    "name": "Bird dog",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-029.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 3; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Bird dog. Equipment: None. Technique: Start on hands and knees. Extend opposite arm and leg, pause, return, then switch. Safety: Keep pelvis level; use shorter reaches if needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 30,
+    "name": "Forearm plank",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-030.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Forearm plank. Equipment: None. Technique: Place forearms under shoulders and legs behind you. Hold a straight, comfortable body line while breathing. Safety: Stop when you can no longer maintain position. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 31,
+    "name": "Side plank from knees",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-031.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 4; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Side plank from knees. Equipment: None. Technique: Lie on your side with knees bent. Lift hips using your forearm and knees, then hold. Switch sides. Safety: Keep elbow under shoulder; avoid shoulder pain. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 32,
+    "name": "Standing calf raise",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-032.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 5; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing calf raise. Equipment: None. Technique: Stand near support. Rise onto the balls of your feet and lower slowly. Safety: Use support for balance; do not bounce. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 33,
+    "name": "Dumbbell biceps curl",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-033.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell biceps curl. Equipment: Dumbbells. Technique: Hold dumbbells at sides. Bend elbows to lift them, then lower slowly. Safety: Keep elbows close and avoid swinging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently.",
+    "sequence": {
+      "files": [
+        "assets/sequences/exercise-033-start.webp",
+        "assets/sequences/exercise-033-move.webp"
+      ],
+      "type": "AI-generated two-position photographic reference",
+      "validation": "Visual match only; not professionally validated"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Dumbbell lateral raise",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-034.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell lateral raise. Equipment: Dumbbells. Technique: With soft elbows, raise dumbbells out to your sides up to a comfortable height, then lower. Safety: Use light weights and avoid shrugging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 35,
+    "name": "March in place",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-035.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 6; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating March in place. Equipment: None. Technique: Stand tall and alternate lifting knees while swinging arms gently. Maintain a comfortable rhythm. Safety: Keep steps low impact; use support if needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 36,
+    "name": "Brisk walk",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-036.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 7; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Brisk walk. Equipment: None. Technique: Walk at a pace that raises breathing but still allows conversation. Safety: Choose an even surface and slow down when needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 37,
+    "name": "Stationary cycling",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-037.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 8; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Stationary cycling. Equipment: Machines. Technique: Adjust seat height and pedal at a steady comfortable pace. Safety: Keep resistance moderate and avoid locking knees. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 38,
+    "name": "Low-impact step touch",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-038.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 9; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Low-impact step touch. Equipment: None. Technique: Step sideways and bring feet together, then repeat in the other direction. Safety: Keep steps small and controlled. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 39,
+    "name": "Single-leg balance",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-039.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 10; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Single-leg balance. Equipment: None. Technique: Stand beside a stable support. Lift one foot slightly and balance; switch sides. Safety: Keep support within reach; keep eyes open. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 40,
+    "name": "Standing chest opener",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-040.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 11; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing chest opener. Equipment: None. Technique: Stand tall and gently open arms out to the sides. Breathe slowly and return. Safety: Avoid forcing shoulders backward. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 41,
+    "name": "Cat\u2013cow",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-041.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 12; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Cat\u2013cow. Equipment: None. Technique: On hands and knees, gently alternate rounding and extending your spine with your breath. Safety: Move only through a comfortable range. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 42,
+    "name": "Standing hip flexor stretch",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-042.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 13; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing hip flexor stretch. Equipment: None. Technique: Take a short staggered stance. Gently shift forward while keeping torso upright. Switch sides. Safety: Avoid forcing the stretch or arching your back. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 43,
+    "name": "Heel-to-toe balance walk",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-043.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 14; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Heel-to-toe balance walk. Equipment: None. Technique: Near a support, walk slowly placing one heel in front of the other foot. Safety: Use a wall or rail for balance. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 44,
+    "name": "Wide-stance squat",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-044.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 15; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Wide-stance squat. Equipment: None. Technique: Take a comfortably wide stance, toes slightly turned out. Bend hips and knees together, then stand. Safety: Keep knees tracking toward toes; avoid forcing a wide stance. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 45,
+    "name": "Dumbbell suitcase squat",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-045.webp",
+    "source": "AI-generated 4\u00d74 exercise contact sheet, tile 16; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell suitcase squat. Equipment: Dumbbells. Technique: Hold dumbbells at your sides. Sit between your hips and stand with a steady trunk. Safety: Keep weights clear of knees and feet. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 46,
+    "name": "Kettlebell goblet squat",
+    "equipment": "Kettlebell",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-046.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 2; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Kettlebell goblet squat. Equipment: Kettlebell. Technique: Hold the bell by its horns close to chest. Squat to a comfortable depth and stand. Safety: Keep wrists comfortable and the bell close. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 47,
+    "name": "Dumbbell reverse lunge",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-047.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 3; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell reverse lunge. Equipment: Dumbbells. Technique: Hold dumbbells at your sides. Step back, lower, then return to standing. Alternate legs. Safety: Use a light load; keep balance and front heel grounded. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 48,
+    "name": "Lateral lunge",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-048.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 4; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Lateral lunge. Equipment: None. Technique: Step sideways, bend the stepping knee and sit hips back. Push back to center and switch sides. Safety: Keep the other leg comfortably straight; use a small step first. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 49,
+    "name": "Single-leg glute bridge",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-049.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 5; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Single-leg glute bridge. Equipment: None. Technique: Lie on your back with one foot planted and the other leg lifted. Raise hips and lower under control. Switch legs. Safety: Keep pelvis level; regress to two feet if your back arches. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 50,
+    "name": "Kickstand hip hinge",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-050.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 6; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Kickstand hip hinge. Equipment: None. Technique: Stand with most weight on one foot and the other toes lightly behind. Hinge at hips, then stand. Switch sides. Safety: Use a support if needed; keep hips square. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 51,
+    "name": "Dumbbell kickstand deadlift",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-051.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 7; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell kickstand deadlift. Equipment: Dumbbells. Technique: Hold dumbbells close to thighs. With rear toes supporting balance, hinge over front leg and stand. Switch sides. Safety: Do not twist or reach lower than a comfortable hinge. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 52,
+    "name": "Bodyweight good morning",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-052.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet, tile 8; visual match checked, technique not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Bodyweight good morning. Equipment: None. Technique: Cross arms over chest, soften knees and send hips back. Return to standing. Safety: Keep spine comfortably neutral; do not force depth. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 53,
+    "name": "Kneeling push-up",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-053.webp",
+    "source": "AI-generated violet studio contact sheet, v28, cell 2; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Kneeling push-up. Equipment: None. Technique: Start with hands under shoulders and knees on floor. Keep shoulders, hips and knees aligned as chest lowers, then press. Safety: Use a mat and keep elbows at a comfortable angle. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 54,
+    "name": "Close-grip wall push-up",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-054.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Close-grip wall push-up. Equipment: None. Technique: Place hands on wall slightly narrower than shoulders. Bend elbows close to ribs and press away. Safety: Do not force a very narrow grip; keep wrists comfortable. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 55,
+    "name": "Dumbbell neutral-grip floor press",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-055.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell neutral-grip floor press. Equipment: Dumbbells. Technique: Lie with knees bent and palms facing each other. Press dumbbells above chest, then lower upper arms to floor. Safety: Keep wrists stacked and lower gently. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 56,
+    "name": "Standing single-arm dumbbell press",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-056.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing single-arm dumbbell press. Equipment: Dumbbells. Technique: Hold one dumbbell at shoulder height. Press overhead without leaning, then lower. Switch arms. Safety: Use manageable load and pain-free shoulder range. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 57,
+    "name": "Dumbbell bent-over row",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-057.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell bent-over row. Equipment: Dumbbells. Technique: Hold two dumbbells, hinge forward and pull elbows toward ribs. Lower without moving torso. Safety: Keep back neutral and use a controlled load. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 58,
+    "name": "Prone T raise",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-058.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Prone T raise. Equipment: None. Technique: Lie face down with arms out to sides. Gently lift arms a few centimeters and lower. Safety: Keep forehead supported and avoid shrugging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 59,
+    "name": "Prone Y raise",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-059.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Prone Y raise. Equipment: None. Technique: Lie face down with arms reaching diagonally overhead. Lift arms gently and lower. Safety: Use a small range and keep neck relaxed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 60,
+    "name": "Reverse dumbbell fly",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-060.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Reverse dumbbell fly. Equipment: Dumbbells. Technique: Hinge forward holding light dumbbells. Raise arms out to sides with soft elbows, then lower. Safety: Avoid swinging or shrugging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 61,
+    "name": "Supine heel taps",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-061.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Supine heel taps. Equipment: None. Technique: Lie on your back, knees over hips. Lower one heel to lightly tap floor and return. Alternate sides. Safety: Keep trunk steady; shorten range if back arches. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 62,
+    "name": "Bent-knee crunch",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-062.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Bent-knee crunch. Equipment: None. Technique: Lie on your back with knees bent. Exhale and lift shoulder blades slightly, then lower slowly. Safety: Avoid pulling on your neck; stop if uncomfortable. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 63,
+    "name": "Quadruped shoulder tap",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-063.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Quadruped shoulder tap. Equipment: None. Technique: Start on hands and knees. Lift one hand to touch opposite shoulder, then return and alternate. Safety: Keep hips steady and use a wider knee stance if needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 64,
+    "name": "Dumbbell hammer curl",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-064.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell hammer curl. Equipment: Dumbbells. Technique: Hold dumbbells with palms facing each other. Curl toward shoulders and lower slowly. Safety: Keep elbows still and avoid swinging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 65,
+    "name": "Dumbbell front raise",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-065.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell front raise. Equipment: Dumbbells. Technique: Raise dumbbells forward to a comfortable height, then lower slowly. Safety: Use light loads and avoid leaning backward. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 66,
+    "name": "Dumbbell standing calf raise",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-066.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell standing calf raise. Equipment: Dumbbells. Technique: Hold light dumbbells and rise onto balls of feet. Lower slowly. Safety: Use a stable support or switch to bodyweight if balance is limited. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 67,
+    "name": "Dumbbell triceps kickback",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-067.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell triceps kickback. Equipment: Dumbbells. Technique: Hinge forward with elbows bent beside ribs. Straighten elbows, then return. Safety: Keep upper arms still; use a light load. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 68,
+    "name": "Low-impact knee lift",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-068.webp",
+    "source": "AI-generated violet studio contact sheet, v28, cell 3; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Low-impact knee lift. Equipment: None. Technique: Alternate comfortable knee lifts with relaxed arm movement. Maintain a steady pace. Safety: Keep feet landing softly and use support if needed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 69,
+    "name": "Standing side reach",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-069.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing side reach. Equipment: None. Technique: Reach one arm overhead and gently lean to the opposite side. Return and switch. Safety: Do not force range or rotate the trunk. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 70,
+    "name": "Ankle rocks",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-070.webp",
+    "source": "AI-generated FITFORM 31 four-photo contact sheet; visually matched, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Ankle rocks. Equipment: None. Technique: Stand in a short staggered stance. Gently move the front knee forward over toes, then back. Switch sides. Safety: Keep front heel down; use support. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 71,
+    "name": "Supine knee-to-chest stretch",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-071.webp",
+    "source": "AI-generated FITFORM 31 four-photo contact sheet; visually matched, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Supine knee-to-chest stretch. Equipment: None. Technique: Lie on your back. Gently bring one knee toward chest, holding behind thigh. Switch sides. Safety: Do not pull forcefully or compress the knee. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 72,
+    "name": "Seated thoracic rotation",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-072.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated thoracic rotation. Equipment: None. Technique: Sit upright on a stable chair, arms crossed. Rotate gently to one side, return, and switch. Safety: Keep hips facing forward and do not force rotation. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 73,
+    "name": "Supine windshield wipers",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-073.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Supine windshield wipers. Equipment: None. Technique: Lie on your back with knees bent. Let knees move gently to one side, return, then switch. Safety: Use a small, comfortable range and keep shoulders relaxed. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 74,
+    "name": "Supported split squat",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-074.webp",
+    "source": "AI-generated 3\u00d73 exercise contact sheet; visually matched to exercise, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Supported split squat. Equipment: None. Technique: Stand in a staggered stance beside a fixed support. Hold it lightly, lower both knees, then rise. Switch sides. Safety: Keep front foot planted. Use a shallow range and a stable support. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 75,
+    "name": "Dumbbell split squat",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-075.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 1; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell split squat. Equipment: Dumbbells. Technique: Hold dumbbells by your sides in a staggered stance. Bend both knees and rise through the front foot. Switch sides. Safety: Keep weights clear of legs; avoid a narrow, unstable stance. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 76,
+    "name": "Dumbbell step-up",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-076.webp",
+    "source": "AI-generated violet studio contact sheet, version 30; visually screened, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell step-up. Equipment: Dumbbells. Technique: Hold light dumbbells and place one whole foot on a low stable step. Step up and lower slowly. Switch sides. Safety: Use a nonslip step and avoid pushing off hard with the trailing leg. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 77,
+    "name": "Kettlebell suitcase deadlift",
+    "equipment": "Kettlebell",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-077.webp",
+    "source": "AI-generated FITFORM 31 four-photo contact sheet; visually matched, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Kettlebell suitcase deadlift. Equipment: Kettlebell. Technique: Place a kettlebell beside one foot. Hinge and bend knees to grip it, stand without leaning, then lower. Switch hands. Safety: Keep the bell close and avoid twisting or side bending. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 78,
+    "name": "Dumbbell sumo deadlift",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-078.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 4; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell sumo deadlift. Equipment: Dumbbells. Technique: Take a comfortable wide stance, holding dumbbells in front of the hips. Hinge and bend knees, then stand. Safety: Keep the weights close and knees in line with toes. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 79,
+    "name": "Resistance-band good morning",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-079.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Resistance-band good morning. Equipment: Bands. Technique: Stand on a long loop band and place the other end across the upper back, not the neck. Hinge forward, then stand. Safety: Use a light intact band; stop if the band slips or presses on the neck. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 80,
+    "name": "Seated dumbbell shoulder press",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-080.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated dumbbell shoulder press. Equipment: Dumbbells. Technique: Sit upright on a stable bench with dumbbells at shoulder height. Press overhead and return slowly. Safety: Use a comfortable shoulder range and avoid arching the back. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 81,
+    "name": "Standing band chest press",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-081.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing band chest press. Equipment: Bands. Technique: Secure a band behind you at chest height. Hold the handles, take a stable stance and press forward. Safety: Use a secure anchor and inspect the band; never anchor to unstable furniture. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 82,
+    "name": "Standing band overhead press",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-082.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing band overhead press. Equipment: Bands. Technique: Stand on the center of a long band, holding both ends at shoulder height. Press overhead and return. Safety: Ensure the band is long enough and securely under both feet. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 83,
+    "name": "Band pull-apart",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-083.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Band pull-apart. Equipment: Bands. Technique: Hold a light band in front of your chest with both arms extended and elbows soft. Pull hands apart, then return. Safety: Keep shoulders down and use a light band; avoid forcing the arms behind you. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 84,
+    "name": "Band face pull",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-084.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Band face pull. Equipment: Bands. Technique: Anchor a band at eye height. Pull the ends toward either side of your face with elbows comfortably raised, then return. Safety: Check the anchor and band before every set; use light resistance. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 85,
+    "name": "Band lat pulldown",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-085.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Band lat pulldown. Equipment: Bands. Technique: Secure a band overhead. Kneel or stand beneath it and pull elbows down toward ribs, then extend arms slowly. Safety: Use an overhead anchor designed for bands; never pull behind the neck. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 86,
+    "name": "Scapular pull-up",
+    "equipment": "Pull-up bar",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-086.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Scapular pull-up. Equipment: Pull-up bar. Technique: Hang from a secure bar with arms straight. Gently draw shoulder blades down to raise your body slightly, then return. Safety: Use foot support if needed and stop if hanging causes shoulder discomfort. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 87,
+    "name": "Standing band biceps curl",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-087.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing band biceps curl. Equipment: Bands. Technique: Stand on a long band with both feet. Bend elbows to bring handles toward shoulders, then lower. Safety: Keep band securely beneath feet and avoid swinging. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 88,
+    "name": "Seated dumbbell curl",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-088.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 5; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated dumbbell curl. Equipment: Dumbbells. Technique: Sit on a stable seat with feet planted and dumbbells by sides. Curl the weights and lower slowly. Safety: Avoid swinging or leaning backward; keep wrists neutral. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 89,
+    "name": "Dumbbell overhead triceps extension",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-089.webp",
+    "source": "AI-generated promotional image, isolated exercise crop",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Dumbbell overhead triceps extension. Equipment: Dumbbells. Technique: Hold one light dumbbell securely with both hands overhead. Bend elbows to lower behind the head, then extend. Safety: Keep the weight secure and use only a comfortable shoulder and elbow range. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 90,
+    "name": "Band triceps pressdown",
+    "equipment": "Bands",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-090.webp",
+    "source": "AI-generated violet studio contact sheet, v29; reference pose only",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Band triceps pressdown. Equipment: Bands. Technique: Anchor a band overhead. Keep elbows close to ribs and press the handles down, then bend elbows to return. Safety: Use a secure overhead anchor and keep the band out of your face. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 91,
+    "name": "Seated dumbbell calf raise",
+    "equipment": "Dumbbells",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-091.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 6; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated dumbbell calf raise. Equipment: Dumbbells. Technique: Sit with feet flat and light dumbbells resting securely on thighs near knees. Lift heels, then lower. Safety: Hold the weights securely; avoid placing them directly on kneecaps. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 92,
+    "name": "Leg extension machine",
+    "equipment": "Machines",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-092.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 7; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Leg extension machine. Equipment: Machines. Technique: Adjust the seat and lower-leg pad. Straighten knees within a comfortable range, then lower the pad slowly. Safety: Align the machine pivot with knees and avoid jerking or forcing extension. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 93,
+    "name": "Supported standing hip abduction",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-093.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 8; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Supported standing hip abduction. Equipment: None. Technique: Stand beside a stable support. Move one leg gently out to the side, return, and switch sides. Safety: Keep pelvis level and avoid leaning sideways. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 94,
+    "name": "Side-lying hip abduction",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-094.webp",
+    "source": "AI-generated 3x3 studio contact sheet, v27, cell 9; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Side-lying hip abduction. Equipment: None. Technique: Lie on your side with the lower leg bent and upper leg straight. Lift the upper leg slightly, then lower. Switch sides. Safety: Avoid rolling pelvis backward or forcing the leg high. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 95,
+    "name": "Seated knee extension",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-095.webp",
+    "source": "AI-generated violet studio contact sheet, v28, cell 6; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated knee extension. Equipment: None. Technique: Sit upright on a stable chair. Straighten one knee to a comfortable range, lower, and switch sides. Safety: Keep the thigh supported and avoid forcing the knee straight. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 96,
+    "name": "Standing cross-body knee lift",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-096.webp",
+    "source": "AI-generated FITFORM 31 four-photo contact sheet; visually matched, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing cross-body knee lift. Equipment: None. Technique: Lift one knee while reaching the opposite arm toward it. Return to standing and alternate sides at a comfortable pace. Safety: Keep movement low impact; use a stable support if balance is limited. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 97,
+    "name": "Low-impact shadow boxing",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-097.webp",
+    "source": "AI-generated violet studio contact sheet, v28, cell 8; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Low-impact shadow boxing. Equipment: None. Technique: Stand with soft knees and hands near chest. Alternate gentle punches into open air, keeping footwork small. Safety: Do not lock elbows or punch at maximum speed. Keep a comfortable breathing rhythm. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 98,
+    "name": "Seated hamstring stretch",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-098.webp",
+    "source": "AI-generated violet studio contact sheet, version 30; visually screened, not professionally validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Seated hamstring stretch. Equipment: None. Technique: Sit near the edge of a stable chair. Extend one leg with heel on floor and hinge slightly forward from hips. Switch sides. Safety: Do not round forcefully or bounce; stop before pain. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  },
+  {
+    "id": 99,
+    "name": "Standing calf stretch",
+    "equipment": "None",
+    "status": "generated-reference",
+    "file": "assets/photos/exercise-099.webp",
+    "source": "AI-generated violet studio contact sheet, v28, cell 4; visual match checked, technique not independently validated",
+    "prompt": "Photorealistic full-body training studio photograph of an adult athlete demonstrating Standing calf stretch. Equipment: None. Technique: Face a wall with hands supported. Step one foot back, heel down and knee comfortably straight. Lean forward gently; switch sides. Safety: Use a stable wall and avoid forcing the ankle or bouncing. Neutral dark athletic clothing, charcoal studio, soft cinematic lighting, no labels, no text, no UI, no logos, all relevant limbs and equipment visible. Single image, professional coaching reference. Verify technique independently."
+  }
+]
