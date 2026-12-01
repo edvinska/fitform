@@ -1,5 +1,5 @@
-# FITFORM 31 — Complete Violet Collection
+# FITFORM photographic assets
 
-100 of 100 exercises have one AI-generated photographic reference each. New: ankle rocks, supine knee-to-chest stretch, kettlebell suitcase deadlift, standing cross-body knee lift. These are synthetic static references, not professionally validated demonstrations. Original movement guides, theme, training engine and storage schema unchanged. Cache revision 31.0.0.
+290 exercise guides have photographic references: 289 dedicated references and one shared starting-position reference (ID 225 reuses ID 30). One home hero and six movement-position assets are also included (297 WebP files). The shared image does not show the knee tap. All are AI-generated static references, not professionally validated technique demonstrations. Follow written safety instructions and check equipment and attachments. See PHOTO-CATALOG.json and CHANGELOG.md.
 
-Version 52 adds six AI-generated start/movement photographs for three exercises. Static visual references only, not professionally validated. A promotional mockup was excluded.
+Use `python tests/photo_audit.py` to check catalog and offline inventory consistency.
